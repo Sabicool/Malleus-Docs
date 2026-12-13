@@ -17,10 +17,10 @@ Malleus is shared through **[AnkiCollab](https://www.ankicollab.com/)**, a free 
 
 ## 2. Let it set everything up
 
-When Anki opens again you'll see **Get the Malleus deck**. Click **Set it up** and follow the steps. It takes about 10–30 minutes, mostly waiting for the download, so use a reliable internet connection.
+When Anki opens again you'll see **Get the Malleus deck**. Click **Set it up** and follow the steps. It takes about 10–30 minutes, mostly waiting for the download, so use a reliable internet connection. At the end it offers a two-minute tour of the add-on.
 
 !!! tip "Closed the message by accident?"
-    Open it again any time from **Tools → Malleus Deck Setup (AnkiCollab)…**
+    Open it again any time from **Tools → Malleus Setup & Tour…**
 
 Here's what the steps do:
 

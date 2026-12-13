@@ -15,7 +15,7 @@ Malleus has moved from AnkiHub to **[AnkiCollab](https://www.ankicollab.com/)**,
 When Anki opens you'll see **Malleus has moved to AnkiCollab**. Click **Move my deck** and follow the steps. It takes about 10–30 minutes, mostly waiting for the download, so use a reliable internet connection and keep Anki open.
 
 !!! tip "Closed the message by accident?"
-    Open it again any time from **Tools → Malleus Deck Setup (AnkiCollab)…**
+    Open it again any time from **Tools → Malleus Setup & Tour…**
 
 <video controls autoplay muted loop playsinline width="700">
   <source src="../../assets/getting-started/switching-from-ankihub-to-ankicollab.mp4" type="video/mp4">
